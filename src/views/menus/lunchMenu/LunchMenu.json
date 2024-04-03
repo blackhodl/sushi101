@@ -1,170 +1,194 @@
-[
-  {
-    "menu": "Lunch Specials",
-    "category": "Bento Box Specials",
-    "title": "Chicken Teriyaki",
-    "price": 12.95,
-    "description": ""
+{
+  "heading": {
+    "title": "Lunch Specials",
+    "subtitle": "Dine in Only. \n Substitutions may cost extra. 11:30 am to 2:30pm"
   },
-  {
-    "menu": "Lunch Specials",
-    "category": "Bento Box Specials",
-    "title": "Beef Teriyaki",
-    "price": 12.95,
-    "description": ""
+  "catetory": {
+    "Bento Box Specials": {
+      "title": "Bento Box Specials",
+      "description": "All Bento Box specials are served with salad, rice, miso sour and one of the following four options: a.) Make Sushi, b.) Japanese Dumplings, c.) Assorted Tempura, d.) Spring Rolls. Maki Sushi = 3 Cali, 3BC BBQ Salmon"
+    },
+    "Ramen": {
+      "title": "Ramen",
+      "description": "Homemade milky and creamy Tonkotsu (pork bone) broth served with boiled eggs, bamboo shoots, black mushroom, sweet corn and green onion. (Can be served Spicy)"
+    },
+    "Stir-fry Teriyaki Bowls": {
+      "title": "Stir-fry Teriyaki Bowls",
+      "description": "Stir-fry on a bad of streamed rice"
+    },
+    "Sushi and Sashimi Lunch": {
+      "title": "Sushi and Sashimi Lunch",
+      "description": "Served with salad and miso soup"
+    }
   },
-  {
-    "menu": "Lunch Specials",
-    "category": "Bento Box Specials",
-    "title": "Salmon Teriyaki",
-    "price": 14.95,
-    "description": ""
-  },
-  {
-    "menu": "Lunch Specials",
-    "category": "Bento Box Specials",
-    "title": "Shrimp Teriyaki",
-    "price": 14.95,
-    "description": ""
-  },
-  {
-    "menu": "Lunch Specials",
-    "category": "Bento Box Specials",
-    "title": "Tonkatsu",
-    "price": 13.95,
-    "description": "Breaded pork cutlet"
-  },
-  {
-    "menu": "Lunch Specials",
-    "category": "Bento Box Specials",
-    "title": "Unagi (BBQ eel)",
-    "price": 15.95,
-    "description": ""
-  },
-  {
-    "menu": "Lunch Specials",
-    "category": "Bento Box Specials",
-    "title": "Spicy Fish Cutlet",
-    "price": 13.95,
-    "description": ""
-  },
-  {
-    "menu": "Lunch Specials",
-    "category": "Bento Box Specials",
-    "title": "Chicken Cutlet",
-    "price": 13.95,
-    "description": ""
-  },
-  {
-    "menu": "Lunch Specials",
-    "category": "Bento Box Specials",
-    "title": "Veggie Bento",
-    "price": 12.95,
-    "description": "3pc Tofu, 4pc Veggie Tempura. Option: Sweet Potato or Avocado Maki. Note: Not Served with Rice"
-  },
-  {
-    "menu": "Lunch Specials",
-    "category": "Ramen",
-    "title": "Chashu Ramen",
-    "price": 11.95,
-    "description": "(can be served spicy) Ramen noodle in homemade Tonkotsu soup."
-  },
-  {
-    "menu": "Lunch Specials",
-    "category": "Ramen",
-    "title": "Tenderous Ribs Ramen",
-    "price": 11.95,
-    "description": "(can be served spicy) Ramen noodle in homemade Tonkotsu soup."
-  },
-  {
-    "menu": "Lunch Specials",
-    "category": "Stir-fry Teriyaki Bowls",
-    "title": "Chicken Teriyaki Bowls",
-    "price": 12.95,
-    "description": "Crab, Salmon, Scallop, Shrimp"
-  },
-  {
-    "menu": "Lunch Specials",
-    "category": "Stir-fry Teriyaki Bowls",
-    "title": "Beef Teriyaki Bowls",
-    "price": 12.95,
-    "description": ""
-  },
-  {
-    "menu": "Lunch Specials",
-    "category": "Stir-fry Teriyaki Bowls",
-    "title": "Shrimp Teriyaki Bowls",
-    "price": 13.95,
-    "description": ""
-  },
-  {
-    "menu": "Lunch Specials",
-    "category": "Stir-fry Teriyaki Bowls",
-    "title": "Seafood Teriyaki Bowls",
-    "price": 14.95,
-    "description": "Crab, Salmon, Scallop, Shrimp"
-  },
-  {
-    "menu": "Lunch Specials",
-    "category": "Sushi and Sashimi Lunch",
-    "title": "Mini Sushi",
-    "price": 10.95,
-    "description": "3 Nigiri, 3 Cali, 3 BC Roll"
-  },
-  {
-    "menu": "Lunch Specials",
-    "category": "Sushi and Sashimi Lunch",
-    "title": "Sushi Lunch",
-    "price": 13.95,
-    "description": "5 Nigiri, 3 Cali, 3 Sp Salmon"
-  },
-  {
-    "menu": "Lunch Specials",
-    "category": "Sushi and Sashimi Lunch",
-    "title": "Sashimi Lunch",
-    "price": 14.95,
-    "description": "2 Salmon, 2 Tuna, 2 Snapper, 2 Clam, 2 Albacore)"
-  },
-  {
-    "menu": "Lunch Specials",
-    "category": "Sushi and Sashimi Lunch",
-    "title": "101 Deluxe",
-    "price": 18.95,
-    "description": "3 Nigiri, 6 Sashimi, 6 Maki"
-  },
-  {
-    "menu": "Lunch Specials",
-    "category": "Sushi and Sashimi Lunch",
-    "title": "101 Deluxe for Two",
-    "price": 36.95,
-    "description": "6 Nigiri, 12 Sashimi, 12 Maki"
-  },
-  {
-    "menu": "Lunch Specials",
-    "category": "Sushi and Sashimi Lunch",
-    "title": "Mini Maki",
-    "price": 10.95,
-    "description": "3 Cali, 3 Sp Salmon, 3 Tekka Maki"
-  },
-  {
-    "menu": "Lunch Specials",
-    "category": "Sushi and Sashimi Lunch",
-    "title": "Maki Lunch",
-    "price": 12.95,
-    "description": "6 Cali, 3 Sp Salmon, 3 BC Roll"
-  },
-  {
-    "menu": "Lunch Specials",
-    "category": "Sushi and Sashimi Lunch",
-    "title": "Gianto~oh Maki",
-    "price": 17.95,
-    "description": "6 Cali, 3 Sp Salmon, 3 BC Roll"
-  },
-  {
-    "menu": "Lunch Specials",
-    "category": "Sushi and Sashimi Lunch",
-    "title": "Veggie Maki",
-    "price": 10.95,
-    "description": "3 Sweet potato, 3 Firecracker Avo, 3 Seaweed Cuke"
-  }
-]
+  "menuItems": [
+    {
+      "menu": "Lunch Specials",
+      "category": "Bento Box Specials",
+      "title": "Chicken Teriyaki",
+      "price": 12.95,
+      "description": ""
+    },
+    {
+      "menu": "Lunch Specials",
+      "category": "Bento Box Specials",
+      "title": "Beef Teriyaki",
+      "price": 12.95,
+      "description": ""
+    },
+    {
+      "menu": "Lunch Specials",
+      "category": "Bento Box Specials",
+      "title": "Salmon Teriyaki",
+      "price": 14.95,
+      "description": ""
+    },
+    {
+      "menu": "Lunch Specials",
+      "category": "Bento Box Specials",
+      "title": "Shrimp Teriyaki",
+      "price": 14.95,
+      "description": ""
+    },
+    {
+      "menu": "Lunch Specials",
+      "category": "Bento Box Specials",
+      "title": "Tonkatsu",
+      "price": 13.95,
+      "description": "Breaded pork cutlet"
+    },
+    {
+      "menu": "Lunch Specials",
+      "category": "Bento Box Specials",
+      "title": "Unagi (BBQ eel)",
+      "price": 15.95,
+      "description": ""
+    },
+    {
+      "menu": "Lunch Specials",
+      "category": "Bento Box Specials",
+      "title": "Spicy Fish Cutlet",
+      "price": 14.95,
+      "description": ""
+    },
+    {
+      "menu": "Lunch Specials",
+      "category": "Bento Box Specials",
+      "title": "Chicken Cutlet",
+      "price": 13.95,
+      "description": ""
+    },
+    {
+      "menu": "Lunch Specials",
+      "category": "Bento Box Specials",
+      "title": "Veggie Bento",
+      "price": 12.95,
+      "description": "3pc Tofu, 4pc Veggie Tempura. Option: Sweet Potato or Avocado Maki. Note: Not Served with Rice"
+    },
+    {
+      "menu": "Lunch Specials",
+      "category": "Ramen",
+      "title": "Chashu(pork belly) Ramen",
+      "price": 11.95,
+      "description": "(can be served spicy) Ramen noodle in homemade Tonkotsu soup."
+    },
+    {
+      "menu": "Lunch Specials",
+      "category": "Ramen",
+      "title": "Tenderous Ribs Ramen",
+      "price": 11.95,
+      "description": "(can be served spicy) Ramen noodle in homemade Tonkotsu soup."
+    },
+    {
+      "menu": "Lunch Specials",
+      "category": "Stir-fry Teriyaki Bowls",
+      "title": "Chicken Teriyaki Bowls",
+      "price": 12.95,
+      "description": "Crab, Salmon, Scallop, Shrimp"
+    },
+    {
+      "menu": "Lunch Specials",
+      "category": "Stir-fry Teriyaki Bowls",
+      "title": "Beef Teriyaki Bowls",
+      "price": 12.95,
+      "description": ""
+    },
+    {
+      "menu": "Lunch Specials",
+      "category": "Stir-fry Teriyaki Bowls",
+      "title": "Shrimp Teriyaki Bowls",
+      "price": 13.95,
+      "description": ""
+    },
+    {
+      "menu": "Lunch Specials",
+      "category": "Stir-fry Teriyaki Bowls",
+      "title": "Seafood Teriyaki Bowls",
+      "price": 14.95,
+      "description": "Crab, Salmon, Scallop, Shrimp"
+    },
+    {
+      "menu": "Lunch Specials",
+      "category": "Sushi and Sashimi Lunch",
+      "title": "Mini Sushi",
+      "price": 10.95,
+      "description": "3 Nigiri, 3 Cali, 3 BC Roll"
+    },
+    {
+      "menu": "Lunch Specials",
+      "category": "Sushi and Sashimi Lunch",
+      "title": "Sushi Lunch",
+      "price": 13.95,
+      "description": "5 Nigiri, 3 Cali, 3 Sp Salmon"
+    },
+    {
+      "menu": "Lunch Specials",
+      "category": "Sushi and Sashimi Lunch",
+      "title": "Sashimi Lunch",
+      "price": 14.95,
+      "description": "2 Salmon, 2 Tuna, 2 Snapper, 2 Clam, 2 Albacore)"
+    },
+    {
+      "menu": "Lunch Specials",
+      "category": "Sushi and Sashimi Lunch",
+      "title": "101 Deluxe",
+      "price": 18.95,
+      "description": "3 Nigiri, 6 Sashimi, 6 Maki"
+    },
+    {
+      "menu": "Lunch Specials",
+      "category": "Sushi and Sashimi Lunch",
+      "title": "101 Deluxe for Two",
+      "price": 36.95,
+      "description": "6 Nigiri, 12 Sashimi, 12 Maki"
+    },
+    {
+      "menu": "Lunch Specials",
+      "category": "Sushi and Sashimi Lunch",
+      "title": "Mini Maki",
+      "price": 10.95,
+      "description": "3 Cali, 3 Sp Salmon, 3 Tekka Maki"
+    },
+    {
+      "menu": "Lunch Specials",
+      "category": "Sushi and Sashimi Lunch",
+      "title": "Maki Lunch",
+      "price": 12.95,
+      "description": "6 Cali, 3 Sp Salmon, 3 BC Roll"
+    },
+    {
+      "menu": "Lunch Specials",
+      "category": "Sushi and Sashimi Lunch",
+      "title": "Gianto~oh Maki",
+      "price": 17.95,
+      "description": "6 Cali, 3 Sp Salmon, 3 BC Roll"
+    },
+    {
+      "menu": "Lunch Specials",
+      "category": "Sushi and Sashimi Lunch",
+      "title": "Veggie Maki",
+      "price": 10.95,
+      "description": "3 Sweet potato, 3 Firecracker Avo, 3 Seaweed Cuke"
+    }
+  ]
+}
