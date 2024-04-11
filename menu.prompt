@@ -1,0 +1,33 @@
+Please convert the JSON file with the format, 
+if fields are missing, please leave it as empty string or 0.
+Remove the comments,
+format: 
+```json
+{
+  "heading": {
+    "title": "string", // The main title of the menu
+    "subtitle": "string" // Subtitle with additional information like availability times
+  },
+  "menu": {
+    "<category_name>": {
+      "title": "string", // Title of the category
+      "description": "string", // Description of the category
+      "menuItems": [
+        {
+          "title": "string", // Name of the menu item
+          "price": "number", // Price of the menu item
+          "description": "string" // Description of the menu item (can be empty)
+        }
+        // Additional menu items as necessary
+      ]
+    }
+    // Additional categories as necessary
+  }
+}
+```
+
+input:
+```json
+
+
+```
