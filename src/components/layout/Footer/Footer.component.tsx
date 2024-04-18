@@ -58,7 +58,7 @@ export const ContactInfo = () => {
 export const GooglaMaps = () => {
   return (
     <iframe
-      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d709.3600699067546!2d-63.49977587074256!3d44.66978615244759!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4b5a2483cd0342ed%3A0x3f1b082e77a5a02b!2s912%20Cole%20Harbour%20Rd%2C%20Dartmouth%2C%20NS%20B2V%202A8!5e0!3m2!1sen!2sca!4v1636364216426!5m2!1sen!2sca"
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2837.4403276703592!2d-63.50180362246223!3d44.66978517107218!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4b5a2594d353f6bd%3A0x8060890fb4f31a40!2sSushi%20101!5e0!3m2!1sen!2sca!4v1713417519344!5m2!1sen!2sca"
       width="100%"
       height="100%"
       allowFullScreen={true}
