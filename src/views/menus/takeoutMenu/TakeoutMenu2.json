@@ -1,8 +1,5 @@
 {
-  "heading": {
-    "title": "Regular Menu",
-    "subtitle": ""
-  },
+  "heading": "Takeout Menu",
   "menu": {
     "Appetizers": {
       "title": "Appetizers",
@@ -45,13 +42,13 @@
         },
         {
           "title": "Lobster Tempura",
-          "price": 16.5,
+          "price": 16.50,
           "description": "Battered & deep fried rock lobster tail"
         },
         {
-          "title": "Tuna (or Salmon) Tataki",
+          "title": "Tuna (or Samlon) Tataki",
           "price": 12.95,
-          "description": "Lightly breaded and slightly deep fried tuna (or salmon) with Japanese spicy salsa"
+          "description": "Lightly breaded and slightly deep fried tuna with Japanese spicy salsa"
         },
         {
           "title": "Beef Tataki",
@@ -60,18 +57,18 @@
         },
         {
           "title": "Edamame",
-          "price": 5.50,
+          "price": 5.5,
           "description": "Boiled soy beans"
         },
         {
           "title": "Spicy Edamame",
-          "price": 6.50,
-          "description": "Spicy soy beans"
+          "price": 6.5,
+          "description": "Spicy boiled soy beans"
         },
         {
           "title": "Ika Tempura",
           "price": 9.5,
-          "description": "Lightly battered & deep fried squid"
+          "description": "Lightly battered & deep fried squid, topped with bonito flakes"
         },
         {
           "title": "Tonkatsu or Chicken Katsu",
@@ -101,49 +98,300 @@
         {
           "title": "Deep Fried Octopus",
           "price": 11.95,
-          "description": "Lightly deep fried baby octoupus mixed with garlic, onion and jalapeno"
+          "description": "Lightly deep fried baby octopus mixed with garlic, onion and jalapeño"
         }
       ]
     },
-    "Soup & Salad": {
-      "title": "Soup & Salad",
-      "description": "",
+    "Noodles": {
+      "title": "Noodles",
+      "description": "Yaki Udon: Pan fried Udon, Yaki-Soba: Pan fried thin egg noddle",
       "menuItems": [
         {
-          "title": "Miso Soup",
-          "price": 2.95,
-          "description": "Soybean paste with tofu, green onion, and seaweed"
-        },
-        {
-          "title": "Spicy Miso Soup",
-          "price": 3.95,
+          "title": "Beef or Chicken Yaki Udon/Soba",
+          "price": 13.95,
           "description": ""
         },
         {
-          "title": "Honey Avocado Salad",
+          "title": "Seafood or Shrimp Yaki Udon/Soba",
+          "price": 14.95,
+          "description": ""
+        },
+        {
+          "title": "Mixed Vegetable Yaki Udon/Soba",
+          "price": 12.95,
+          "description": ""
+        },
+        {
+          "title": "Ramen",
+          "price": 14.95,
+          "description": "Ramen noodle in homemade Tonkotsu soup. Can be served spicy, Chashu (pork belly) or tenderous rib"
+        },
+        {
+          "title": "Shoyu Ramen",
+          "price": 15.95,
+          "description": "Slow-cooked beef short ribs, with beef broth, served with cabbage, corn, boiledegg, and green onion"
+        }
+      ]
+    },
+    "Bento Box Dinner": {
+      "title": "Bento Box Dinner",
+      "description": "All Bento Box Dinners Served with Soup, Salad & Rice",
+      "menuItems": [
+        {
+          "title": "Tokyo Bento",
+          "price": 21.95,
+          "description": "Tokyo spring roll, assorted tempura, grilled salmon or shrimp, cucumber roll"
+        },
+        {
+          "title": "Osaka Bento",
+          "price": 19.95,
+          "description": "Agedashi tofu, assorted tempura, chicken or beef stir-fry with vegetables, asparagus roll"
+        },
+        {
+          "title": "Lobster Tail Bento Box",
+          "price": 26.95,
+          "description": "Rock lobster, stir-fired with ginger and green onion, served with house salad, veggie dumpling, rice and California roll"
+        }
+      ]
+    },
+    "To Go Bento Box": {
+      "title": "To Go Bento Box",
+      "description": "All Bento Box specials are served with rice and vegetables and your choice from one of the following four options: a) Maki Sushi (3 California, 3 BC Salmon), b) Japanese Dumplings, c) Assorted Tempura, d) Spring Rolls",
+      "menuItems": [
+        {
+          "title": "Chicken Teriyaki ",
+          "price": 12.95,
+          "description": ""
+        },
+        {
+          "title": "Beef Teriyaki",
+          "price": 12.95,
+          "description": ""
+        },
+        {
+          "title": "Salmon Teriyaki",
+          "price": 14.95,
+          "description": ""
+        },
+        {
+          "title": "Shrimp Teriyaki",
+          "price": 14.95,
+          "description": ""
+        },
+        {
+          "title": "Unagi (BBQ Eel)",
+          "price": 15.95,
+          "description": ""
+        },
+        {
+          "title": "Tonkatsu (Breaded Prok Cutlet)",
+          "price": 13.95,
+          "description": ""
+        },
+        {
+          "title": "Chicken Cutlet",
+          "price": 13.95,
+          "description": ""
+        },
+        {
+          "title": "Spicy Fish Cutlet",
+          "price": 13.95,
+          "description": ""
+        }
+      ]
+    },
+    "Party Trays": {
+      "title": "Party Trays",
+      "description": "",
+      "menuItems": [
+        {
+          "title": "Sushi 101 Platter",
+          "price": 55.95,
+          "description": "Nigiri: 2 Salmon, 2 Tuna, 2 Snapper, 2 Shrimp, 2 Butterfish Sashimi: 2 Salmon, 2 Albacore, 2 Snapper, Tuna, Surf Clam Maki: 6 California Roll, 4 Black Dragon, 4 Gold Dragon"
+        },
+        {
+          "title": "Mini Tray (62 pcs)",
+          "price": 57.95,
+          "description": "12 California, 12 Spicy Tuna, 12 Spicy Salmon, 8 Dynamite, 6 Philly, 6 Avocado, 6 Cucumber"
+        },
+        {
+          "title": "Veggie Special (62 pcs)",
+          "price": 55.95,
+          "description": "12 Grilled Veggie, 12 Avocado, 12 Cucumber, 12 Grilled Asparagus, 12 Sweet Potato, 2 Tofu Pouch"
+        },
+        {
+          "title": "Mini Premium (70 pcs)",
+          "price": 65.95,
+          "description": "6 California, 12 Spicy Tuna, 12 Spicy Salmon, 8 Dynamite, 6 Philly, 6 Avocado, 6 Cucumber, 6 BBQ Salmon, 8 Spider"
+        },
+        {
+          "title": "Nigiri Special",
+          "price": 75.95,
+          "description": "4 Tuna, 4 Salmon, 4, Butterfish 4 Shrimp, 4 Snapper, 4 Octopus, 6 California 6 Spicy salmon"
+        },
+        {
+          "title": "Sashimi Special",
+          "price": 93.95,
+          "description": "6 Tuna, 6 Salmon, 6 Red shrimp, 6 Surf Clam, 6 Snapper, 3 Octopus, 6 Butterfish, 3 Cuttle Fish, 6 Albacore"
+        },
+        {
+          "title": "Deluxe Tray",
+          "price": 99.95,
+          "description": "8 White/Gold Dragon, 8 Green/Red Dragon, 6 Philly, 12 Spicy Salmon,12 Spicy Tuna, 8 Salmon Nigiri, 4 Tuna Nigiri, 4 Shrimp Nigiri, 4 Albacore Nigiri, 4 Butterfish Nigiri"
+        }
+      ]
+    },
+    "Traditional Maki": {
+      "title": "Traditional Maki",
+      "description": "Roll Sushi with Seaweed. Soy Sheet Add $1.00, Extra Sauce $1.50",
+      "menuItems": [
+        {
+          "title": "Tekka Maki (Tuna 6pcs)",
+          "price": 6.50,
+          "description": ""
+        },
+        {
+          "title": "Sake Maki (Salmon 6pcs)",
+          "price": 5.5,
+          "description": ""
+        },
+        {
+          "title": "Spicy Tuna or Scallop (6pcs)",
+          "price": 7.50,
+          "description": "Tuna or scallop, tempura bits, & spicy sauce"
+        },
+        {
+          "title": "Spicy Salmon (6pcs)",
           "price": 6.5,
-          "description": "Assorted greens with honey avocado dressing"
+          "description": "Salmon, green onion, tempura bits, & spicy sauce"
         },
         {
-          "title": "House Salad",
-          "price": 4.5,
-          "description": "Assorted greens with house dressing"
+          "title": "Spicy Crab (6pcs)",
+          "price": 6.5,
+          "description": "Crab, tempura bits, & spicy sauce"
         },
         {
-          "title": "Hiyashi Wakame",
+          "title": "Philadelphia Roll (6pcs)",
+          "price": 7.5,
+          "description": "Smoked salmon, cucumber, cream cheese, & green onion"
+        },
+        {
+          "title": "Spider Roll - Soft Shell Crab (8 pcs)",
+          "price": 12.50,
+          "description": "Fried soft shell crab with lettuce, avocado, cuke, and fish roe with eel sauce"
+        },
+        {
+          "title": "California Roll (6pcs)",
+          "price": 5.5,
+          "description": "Avocado, crab meat, cucumber, and fish roe (optional)"
+        },
+        {
+          "title": "Deep Fried California (8pcs)",
+          "price": 6.95,
+          "description": "Avocado, crab meat, cucumber, and fish roe (optional)"
+        },
+        {
+          "title": "BC BBQ Salmon Roll (6pcs)",
           "price": 5.95,
-          "description": "Japanese Seaweed Salad"
+          "description": "Grilled salmon, cucumber, lettuce, and avocado with eel sauce"
         },
         {
-          "title": "Mango Salad",
+          "title": "Albacore Tuna Roll (6pcs)",
+          "price": 6.95,
+          "description": "White tuna, cucumber, lettuce, and avocado with eel sauce"
+        },
+        {
+          "title": "Unagi Maki (6pcs)",
+          "price": 7.5,
+          "description": "BBQ eel and avocado"
+        },
+        {
+          "title": "Dynamite Maki (8 pcs)",
+          "price": 8.95,
+          "description": "2 pieces shrimp tempura, cucumber, lettuce, and avocado"
+        },
+        {
+          "title": "Teriyaki Beef (or Chicken) Roll (6pcs)",
+          "price": 7.50,
+          "description": "Grilled beef OR chicken, fried onion, lettuce, and cucumber with teriyaki sauce"
+        },
+        {
+          "title": "Alaska Roll (6pcs)",
+          "price": 6.5,
+          "description": "Salmon OR Tuna, avocado, and cucumber"
+        }
+      ]
+    },
+    "Vegetarian Maki": {
+      "title": "Vegetarian Maki",
+      "description": "",
+      "menuItems": [
+        {
+          "title": "Avocado Maki (6pcs)",
+          "price": 5.5,
+          "description": ""
+        },
+        {
+          "title": "Kappa (Cucumber) Maki (6pcs)",
+          "price": 4.95,
+          "description": ""
+        },
+        {
+          "title": "Grilled Veggie Maki (6pcs)",
+          "price": 5.95,
+          "description": ""
+        },
+        {
+          "title": "Sweet Potato Maki (6pcs)",
+          "price": 5.95,
+          "description": ""
+        },
+        {
+          "title": "Sweet Dreams (8pcs)",
           "price": 7.95,
-          "description": "Mango, cucumber, potato, seaweed, and cilantro"
+          "description": "Sweet potato tempura, avocado and cream cheese"
+        },
+        {
+          "title": "Firecrackers Dream (8pcs)",
+          "price": 7.95,
+          "description": "Your choice of cucumber or avocado with spicy mayo, tempura bits, and bread crumbs"
+        },
+        {
+          "title": "Vegetable Dragon Roll (8pcs)",
+          "price": 10.95,
+          "description": "Sweet potato tempura, cuke, avocado, assorted grilled veggies, and tofu pouch"
+        },
+        {
+          "title": "Inari Tofu Pouch (2pcs)",
+          "price": 4.95,
+          "description": ""
+        },
+        {
+          "title": "AC Roll (6pcs)",
+          "price": 5.95,
+          "description": "Avocado and cucumber"
+        },
+        {
+          "title": "Vegetable volcano roll(10pcs)",
+          "price": 12.95,
+          "description": "Breaded and deep fried sushi roll with sweet potato tempura, avocado, and cream cheese, topped with chopped sipcy and Japanese salad"
+        }
+      ]
+    },
+    "Kids Meal": {
+      "title": "Kids Meal",
+      "description": "",
+      "menuItems": [
+        {
+          "title": "Hutton Special",
+          "price": 7.95,
+          "description": "Sweet potato, tempura, avocado, rice and ice cream"
         }
       ]
     },
     "Sushi & Sashimi": {
       "title": "Sushi & Sashimi",
-      "description": "",
+      "description": "Nigiri Sushi (2pcs), Sashimi (3pcs)",
       "menuItems": [
         {
           "title": "Ebi - Red Shrimp Nigiri",
@@ -287,6 +535,42 @@
         }
       ]
     },
+    "Soup & Salad": {
+      "title": "Soup & Salad",
+      "description": "",
+      "menuItems": [
+        {
+          "title": "Miso Soup",
+          "price": 2.95,
+          "description": "Soybean paste with tofu, green onion, and seaweed"
+        },
+        {
+          "title": "Spicy Miso Soup",
+          "price": 3.95,
+          "description": ""
+        },
+        {
+          "title": "Honey Avocado Salad",
+          "price": 6.5,
+          "description": "Assorted greens with honey avocado dressing"
+        },
+        {
+          "title": "House Salad",
+          "price": 4.5,
+          "description": "Assorted greens with house dressing"
+        },
+        {
+          "title": "Hiyashi Wakame",
+          "price": 5.95,
+          "description": "Japanese Seaweed Salad"
+        },
+        {
+          "title": "Mango Salad",
+          "price": 7.95,
+          "description": "Mango, cucumber, potato, seaweed, and cilantro"
+        }
+      ]
+    },
     "Sushi Pizza": {
       "title": "Sushi Pizza",
       "description": "",
@@ -318,158 +602,36 @@
         }
       ]
     },
-    "Traditional Maki": {
-      "title": "Traditional Maki",
+    "Donburi Mono": {
+      "title": "Donburi Mono",
       "description": "",
       "menuItems": [
         {
-          "title": "Tekka Maki (Tuna 6pcs)",
-          "price": 6.50,
-          "description": ""
+          "title": "Tekka Don",
+          "price": 19.95,
+          "description": "Marinated Fresh Tuna on Sushi Rice"
         },
         {
-          "title": "Sake Maki (Salmon 6pcs)",
-          "price": 5.5,
-          "description": ""
+          "title": "Unaju",
+          "price": 17.95,
+          "description": "Barbequed Eel on Rice"
         },
         {
-          "title": "Spicy Tuna or Scallop (6pcs)",
-          "price": 6.95,
-          "description": "Tuna, green onion, tempura bits, & spicy sauce"
+          "title": "Sake Don",
+          "price": 16.95,
+          "description": "Salmon on Sushi Rice"
         },
         {
-          "title": "Spicy Salmon (6pcs)",
-          "price": 6.5,
-          "description": "Salmon, green onion, tempura bits, & spicy sauce"
-        },
-        {
-          "title": "Spicy Crab (6pcs)",
-          "price": 6.5,
-          "description": "Crab, tempura bits, & spicy sauce"
-        },
-        {
-          "title": "Philadelphia Roll (6pcs)",
-          "price": 7.5,
-          "description": "Smoked salmon, cucumber, cream cheese, & green onion"
-        },
-        {
-          "title": "Spider Roll - Soft Shell Crab (8 pcs)",
-          "price": 12.50,
-          "description": "Fried soft shell crab with lettuce, avocado, cuke, and fish roe with eel sauce"
-        },
-        {
-          "title": "California Roll (6pcs)",
-          "price": 5.5,
-          "description": "Avocado, crab meat, cucumber, and fish roe (optional)"
-        },
-        {
-          "title": "Deep Fried California (8pcs)",
-          "price": 6.95,
-          "description": "Avocado, crab meat, cucumber, and fish roe (optional)"
-        },
-        {
-          "title": "BC BBQ Salmon Roll (6pcs)",
-          "price": 5.95,
-          "description": "Grilled salmon, cucumber, lettuce, and avocado with eel sauce"
-        },
-        {
-          "title": "Albacore Tuna Roll (6pcs)",
-          "price": 6.95,
-          "description": "White tuna, cucumber, lettuce, and avocado with eel sauce"
-        },
-        {
-          "title": "Unagi Maki (6pcs)",
-          "price": 7.5,
-          "description": "BBQ eel and avocado"
-        },
-        {
-          "title": "Dynamite Maki (8 pcs)",
-          "price": 8.95,
-          "description": "2 pieces shrimp tempura, cucumber, lettuce, and avocado"
-        },
-        {
-          "title": "Teriyaki Roll (6pcs)",
-          "price": 7.50,
-          "description": "Grilled beef OR chicken, fried onion, lettuce, and cucumber with teriyaki sauce"
-        },
-        {
-          "title": "Alaska Roll (6pcs)",
-          "price": 6.5,
-          "description": "Salmon OR Tuna, avocado, and cucumber"
-        }
-      ]
-    },
-    "Vegetarian Maki": {
-      "title": "Vegetarian Maki",
-      "description": "",
-      "menuItems": [
-        {
-          "title": "Avocado Maki (6pcs)",
-          "price": 5.5,
-          "description": ""
-        },
-        {
-          "title": "Kappa (Cucumber) Maki (6pcs)",
-          "price": 4.95,
-          "description": ""
-        },
-        {
-          "title": "Grilled Veggie Maki (6pcs)",
-          "price": 5.95,
-          "description": ""
-        },
-        {
-          "title": "Sweet Potato Maki (6pcs)",
-          "price": 5.95,
-          "description": ""
-        },
-        {
-          "title": "Sweet Dreams (8pcs)",
-          "price": 7.95,
-          "description": "Sweet potato tempura, avocado and cream cheese"
-        },
-        {
-          "title": "Firecrackers Dream (8pcs)",
-          "price": 7.95,
-          "description": "Your choice of cucumber or avocado with spicy mayo, tempura bits, and bread crumbs"
-        },
-        {
-          "title": "Vegetable Dragon Roll (8pcs)",
-          "price": 10.95,
-          "description": "Sweet potato tempura, cuke, avocado, assorted grilled veggies, and tofu pouch"
-        },
-        {
-          "title": "Inari Tofu Pouch (2pcs)",
-          "price": 4.95,
-          "description": ""
-        },
-        {
-          "title": "AC Roll (6pcs)",
-          "price": 5.95,
-          "description": "Avocado and cucumber"
-        },
-        {
-          "title": "Vegetable volcano roll(10pcs)",
-          "price": 12.95,
-          "description": "Breaded and deep fried sushi roll with sweet potato tempura, avocado, and cream cheese, topped with chopped sipcy and Japanese salad"
-        }
-      ]
-    },
-    "Kids Meal": {
-      "title": "Kids Meal",
-      "description": "",
-      "menuItems": [
-        {
-          "title": "Hutton Special",
-          "price": 7.95,
-          "description": "Sweet potato, tempura, avocado, rice and ice cream"
+          "title": "Kaisen Chirashi Don",
+          "price": 22.50,
+          "description": "Assorted Sashimi on a bed of Sushi Rice"
         }
       ]
     },
     "Fusion Special": {
       "title": "Fusion Special",
       "description": "Soy Sheed Add $1.00 Extra Sauce $1.50 on the side",
-      "menuItems": [
+      "menuItems": [  
         {
           "title": "Sushi 101 House Roll (8pcs)",
           "price": 11.95,
@@ -619,7 +781,7 @@
     },
     "Sushi & Sashimi Course Dinner": {
       "title": "Sushi & Sashimi Course Dinner",
-      "description": "",
+      "description": "Served with Miso Soup and House Salad. Vegan options served with Full House Salad. Soy Sheet Add $1.00 per Roll, Extra Sauce $1.50. (Soup and Salad Dine in only)",
       "menuItems": [
         {
           "title": "Assorted Sashimi Dinner (14 pcs Sashimi)",
@@ -660,99 +822,32 @@
           "title": "Vegetable Maki Combo (18pcs)",
           "price": 16.95,
           "description": "6 Sweet Potato Roll, 6 Grilled Vegetable, and 6 Asparagus Roll"
-        },
-        {
-          "title": "Kaisen Chirashi Don",
-          "price": 22.5,
-          "description": "Assorted Sashimi on a bed of Sushi Rice"
-        },
-        {
-          "title": "Tekka Don",
-          "price": 19.95,
-          "description": "Marinated fish, Tuna and Avocado on Sushi Rice"
-        },
-        {
-          "title": "Sake Don",
-          "price": 16.95,
-          "description": "Marinated Fresh Salmon, and Avocado on Sushi Rice"
-        },
-        {
-          "title": "Sushi 101 Boat (for 2 persons)",
-          "price": 55.95,
-          "description": "Nigiri: 2 Salmon, 2 Tuna, 2 Snapper, 2 Shrimp, 2 Butter Fish Sashimi: 2 Salmon, 2 Albacore, 2 Snapper, Tuna, Surf Clam Maki: 6 California Roll, 4 Black Dragon, 4 Gold Dragon"
         }
       ]
     },
-    "Kaiseki": {
-      "title": "Kaiseki",
-      "description": "",
+    "Stir-fry Teriyaki Bowls": {
+      "title": "Stir-fry Teriyaki Bowls",
+      "description": "Stir-fry on a bed of steamed rice",
       "menuItems": [
         {
-          "title": "Teriyaki Dinner",
-          "price": null,
-          "description": "Chicken 17.95 | Beef 18.95 | Salmon 18.95 | Shrimp 18.95 | Scallops 19.95"
-        },
-        {
-          "title": "Teriyaki Combo Dinner",
-          "price": 22.95,
-          "description": "Your choice of any 2 items of teriyaki chicken, beef, salmon, shrimp or scallops, served with rice & teriyaki sauce. Garnished with zucchini, eggplant, green onion, fried onion and fried sweet potato"
-        }
-      ]
-    },
-    "Bento Box Dinner": {
-      "title": "Bento Box Dinner",
-      "description": "",
-      "menuItems": [
-        {
-          "title": "Tokyo Bento",
-          "price": 21.95,
-          "description": "Tokyo spring roll, assorted tempura, grilled salmon or shrimp, cucumber roll"
-        },
-        {
-          "title": "Osaka Bento",
-          "price": 19.95,
-          "description": "Agedashi tofu, assorted tempura, chicken or beef stir-fry with vegetables, asparagus roll"
-        },
-        {
-          "title": "Lobster Tail Bento Box",
-          "price": 26.95,
-          "description": "Rock lobster, stir-fired with ginger and green onion, served with house salad, veggie dumpling, rice and California roll"
-        },
-        {
-          "title": "Unaju",
-          "price": 18.95,
-          "description": "Barbecued eel on rice with cucumber"
-        }
-      ]
-    },
-    "Noodles": {
-      "title": "Noodles",
-      "description": "Yaki-udon or Yaki-Soba (Pan Fried Noodle)",
-      "menuItems": [
-        {
-          "title": "Beef or Chicken Yaki Udon/Soba",
-          "price": 13.95,
-          "description": ""
-        },
-        {
-          "title": "Seafood or Shrimp Yaki Udon/Soba",
-          "price": 13.95,
-          "description": ""
-        },
-        {
-          "title": "Vegetable Yaki Udon/Soba",
+          "title": "Chicken",
           "price": 12.95,
           "description": ""
         },
         {
-          "title": "Ramen",
-          "price": 14.95,
-          "description": "Ramen noodle in homemade Tonkotsu soup. Can be served spicy, Chashu (pork belly) or tenderous rib"
+          "title": "Beef",
+          "price": 12.95,
+          "description": ""
         },
         {
-          "title": "Shoyu Ramen",
+          "title": "Shrimp",
+          "price": 14.95,
+          "description": ""
+        },
+        {
+          "title": "Seafood",
           "price": 15.95,
-          "description": "Slow-cooked beef short ribs, with beef broth, served with cabbage, corn, boiledegg, and green onion"
+          "description": "Crab, Salmon, Scallop, Shrimp"
         }
       ]
     }

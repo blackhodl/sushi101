@@ -10,7 +10,13 @@ import { sushi101Theme } from "@config/theme";
 import { LogoWhite } from "@components/layout/Menu/LaptopMenu/LaptopMenu.component";
 import { MenuCategoryItem } from "@views/menus/Menus.type";
 
-export const CategoryTitle = ({ category }: { category: string }) => {
+export const CategoryTitle = ({
+  category,
+  descriptions = "",
+}: {
+  category: string;
+  descriptions?: string;
+}) => {
   return (
     <Grid
       item
@@ -25,6 +31,11 @@ export const CategoryTitle = ({ category }: { category: string }) => {
       <Typography color={"primary"} variant="h5">
         {category}
       </Typography>
+      {descriptions && (
+        <Typography color={"secondary.light"} variant="subtitle2">
+          {descriptions}
+        </Typography>
+      )}
     </Grid>
   );
 };
@@ -35,7 +46,7 @@ export const MenuItem = ({
   title,
 }: {
   title: string;
-  price: number;
+  price: number | null;
   description: string;
 }) => {
   return (
@@ -53,9 +64,11 @@ export const MenuItem = ({
         <Grid item>
           <Typography variant="h6">{title}</Typography>
         </Grid>
-        <Grid item>
-          <Typography variant="h6">{price.toFixed(2)}</Typography>
-        </Grid>
+        {price && (
+          <Grid item>
+            <Typography variant="h6">{price.toFixed(2)}</Typography>
+          </Grid>
+        )}
       </Grid>
       <Grid item>
         <Typography variant="caption">{description}</Typography>

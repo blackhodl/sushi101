@@ -1,7 +1,7 @@
 const fs = require('fs');
 
 // Read the JSON file
-fs.readFile('RegularMenu.json', 'utf8', (err, data) => {
+fs.readFile('TakeoutMenu.json', 'utf8', (err, data) => {
     if (err) {
         console.error('Error reading file:', err);
         return;

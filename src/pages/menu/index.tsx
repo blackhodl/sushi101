@@ -1,37 +1,30 @@
-import { HomeView } from '@views/home/Home.view'
-import type { GetStaticProps, NextPage } from 'next'
-import menuJson from '@views/menus/regularMenu/RegularMenu.json'
-import { MenuRow } from '@views/menus/Menus.type'
-import { RegularMenuView } from '@views/menus/regularMenu/RegularMenu.view'
+import type { GetStaticProps, NextPage } from "next";
+import { menu, heading } from "@views/menus/DineInMenu/RegularMenu2.json";
 
+import { DineInMenuView } from "@views/menus/DineInMenu/DineInMenu.view";
+import type { DineInMenu } from "@views/menus/DineInMenu/DineInMenu.type";
 
-interface MenuProps {
-  listMap: Record<string, MenuRow[]>
+interface DineInMenuProps {
+  dineInMenu: DineInMenu;
 }
 
-export const getStaticProps: GetStaticProps<MenuProps> = async (context) => {
-
-
-  const listMap: Record<string, MenuRow[]> = {}
-  menuJson.forEach((item) => {
-    if (!listMap[item.category]) {
-      listMap[item.category] = []
-    }
-    listMap[item.category].push(item)
-  })
-
+export const getStaticProps: GetStaticProps<DineInMenuProps> = async (
+  context
+) => {
+  const dineInMenu: DineInMenu = {
+    menu,
+    heading,
+  };
 
   return {
     props: {
-      listMap
-    }
-  }
-}
+      dineInMenu,
+    },
+  };
+};
 
-const Menu: NextPage<MenuProps> = (props) => {
-  return (
-    <RegularMenuView  listMap={props.listMap}/>
-  )
-}
+const Menu: NextPage<DineInMenuProps> = (props) => {
+  return <DineInMenuView dineInMenu={props.dineInMenu} />;
+};
 
-export default Menu
+export default Menu;
